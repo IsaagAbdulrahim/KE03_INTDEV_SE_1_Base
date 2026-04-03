@@ -2,7 +2,7 @@ name: Run pylint
 
 on:
   push:
-    branches: [ main ]
+    branches: [ master ]
 
 jobs:
   build:
